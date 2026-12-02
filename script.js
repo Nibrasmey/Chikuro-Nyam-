@@ -229,7 +229,7 @@ const IMG = {
           text: 'Datang ke outlet, sebut namamu, Chikuro siap dibawa.',
         },
       ],
-      payTitle: 'Pembayaran & pengambilan',
+      payTitle: 'Pembayaran',
       payments: [
         {
           name: 'Tunai',
@@ -946,7 +946,6 @@ function brandHTML(s, showLogo = false) {
           <h2 class="sec-title rv" data-anim="up">${esc(hw.payTitle)}</h2>
           <div class="pay__grid">
             ${hw.payments.map((p, i) => `<div class="pay__item rv" data-anim="zoom" style="--dl:${i * 120}ms"><span class="pay__ic">${icon(payIcon(p.name))}</span><div><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p></div></div>`).join('')}
-            ${hw.pickups.map((p, i) => `<div class="pay__item rv" data-anim="up" style="--dl:${(i + 1) * 140}ms"><span class="pay__ic pay__ic--alt">${icon(i ? 'truck' : 'store')}</span><div><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p></div></div>`).join('')}
           </div>
         </div>
       </div>
